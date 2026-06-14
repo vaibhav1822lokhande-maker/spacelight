@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexGen Autonomous Smart Satellite — Hackathon Presentation</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="presentation-container" id="presentation">
+
+  <!-- SLIDE 1 — TITLE -->
+  <section class="slide active" id="slide-1">
+    <div class="slide-bg">
+      <img src="assets/deep_space_nebula.png" alt="Deep Space">
+      <div class="overlay-gradient"></div>
+    </div>
+    <div class="slide-content title-slide">
+      <div class="glitch-container">
+        <div class="hex-badge">🛰️</div>
+        <h1 class="glitch" data-text="NexGen SmartSat">NexGen SmartSat</h1>
+        <p class="subtitle typewriter">Next-Generation Autonomous Smart Satellite Platform</p>
+      </div>
+      <div class="title-details">
+        <div class="detail-chip"><span class="chip-icon">⚡</span> Hybrid Communication</div>
+        <div class="detail-chip"><span class="chip-icon">🧠</span> AI-Driven Autonomy</div>
+        <div class="detail-chip"><span class="chip-icon">🔧</span> Self-Repairing Systems</div>
+      </div>
+      <div class="team-badge">
+        <span class="pulse-dot"></span> Space Research Hackathon 2026
+      </div>
+    </div>
+    <div class="scan-line"></div>
+  </section>
+
+  <!-- SLIDE 2 — PROBLEM STATEMENT -->
+  <section class="slide" id="slide-2">
+    <div class="slide-bg"><div class="stars-bg"></div><div class="overlay-dark"></div></div>
+    <div class="slide-content">
+      <div class="section-label">01 // PROBLEM</div>
+      <h2 class="slide-title">The Challenge of <span class="accent">Modern Satellites</span></h2>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="problem-icon">📡</div>
+          <h3>Limited Communication</h3>
+          <p>Single-mode radio systems create bandwidth bottlenecks and signal delays across vast distances</p>
+          <div class="severity-bar"><div class="severity-fill" style="width:85%"></div></div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">🌡️</div>
+          <h3>Thermal Failures</h3>
+          <p>Extreme temperature swings (-150°C to +150°C) cause component degradation and mission loss</p>
+          <div class="severity-bar"><div class="severity-fill" style="width:90%"></div></div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">⏱️</div>
+          <h3>Ground Dependency</h3>
+          <p>Satellites rely on Earth-based commands with 2-20 minute latency, limiting real-time response</p>
+          <div class="severity-bar"><div class="severity-fill" style="width:75%"></div></div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-icon">💀</div>
+          <h3>Single Point of Failure</h3>
+          <p>Monolithic architectures mean one component failure can terminate an entire mission</p>
+          <div class="severity-bar"><div class="severity-fill" style="width:95%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 3 — OUR SOLUTION -->
+  <section class="slide" id="slide-3">
+    <div class="slide-bg">
+      <img src="assets/smart_satellite.png" alt="Smart Satellite">
+      <div class="overlay-gradient-left"></div>
+    </div>
+    <div class="slide-content solution-layout">
+      <div class="solution-text">
+        <div class="section-label">02 // SOLUTION</div>
+        <h2 class="slide-title">NexGen <span class="accent">SmartSat</span> Platform</h2>
+        <p class="solution-desc">An autonomous, modular satellite architecture featuring hybrid radio-optical communication, onboard AI processing, advanced thermal management, and self-diagnostic repair capabilities.</p>
+        <div class="solution-stats">
+          <div class="stat"><span class="stat-num">6</span><span class="stat-label">Core Modules</span></div>
+          <div class="stat"><span class="stat-num">10x</span><span class="stat-label">Bandwidth Gain</span></div>
+          <div class="stat"><span class="stat-num">AI</span><span class="stat-label">Autonomous Ops</span></div>
+          <div class="stat"><span class="stat-num">99.9%</span><span class="stat-label">Uptime Target</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 4 — ARCHITECTURE -->
+  <section class="slide" id="slide-4">
+    <div class="slide-bg"><div class="circuit-bg"></div><div class="overlay-dark"></div></div>
+    <div class="slide-content">
+      <div class="section-label">03 // ARCHITECTURE</div>
+      <h2 class="slide-title">Modular <span class="accent">System Architecture</span></h2>
+      <div class="arch-diagram">
+        <div class="arch-center">
+          <div class="center-core">
+            <span>🧠</span>
+            <p>AI CORE</p>
+          </div>
+        </div>
+        <div class="arch-module mod-1">
+          <div class="mod-icon">📡</div>
+          <div class="mod-info">
+            <h4>Communication</h4>
+            <ul><li>Radio Antenna</li><li>Optical Laser Link</li><li>Adaptive Switching</li></ul>
+          </div>
+        </div>
+        <div class="arch-module mod-2">
+          <div class="mod-icon">🌡️</div>
+          <div class="mod-info">
+            <h4>Thermal</h4>
+            <ul><li>Heat Pipes</li><li>Phase-Change Materials</li><li>Smart Radiators</li></ul>
+          </div>
+        </div>
+        <div class="arch-module mod-3">
+          <div class="mod-icon">⚡</div>
+          <div class="mod-info">
+            <h4>Power</h4>
+            <ul><li>Solar Arrays</li><li>Battery Banks</li><li>Nuclear Backup</li></ul>
+          </div>
+        </div>
+        <div class="arch-module mod-4">
+          <div class="mod-icon">🔧</div>
+          <div class="mod-info">
+            <h4>Repair</h4>
+            <ul><li>Micro-Robotics</li><li>Self-Diagnostics</li><li>Hot-Swap Modules</li></ul>
+          </div>
+        </div>
+        <div class="arch-module mod-5">
+          <div class="mod-icon">🔭</div>
+          <div class="mod-info">
+            <h4>Payload</h4>
+            <ul><li>Telescope</li><li>Earth Observation</li><li>Instruments</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 5 — AI CORE -->
+  <section class="slide" id="slide-5">
+    <div class="slide-bg">
+      <img src="assets/ai_neural_network.png" alt="AI Neural Network">
+      <div class="overlay-gradient"></div>
+    </div>
+    <div class="slide-content">
+      <div class="section-label">04 // AI AUTONOMY</div>
+      <h2 class="slide-title">Onboard <span class="accent">AI Intelligence</span></h2>
+      <div class="ai-features">
+        <div class="ai-card">
+          <div class="ai-card-header">
+            <span class="ai-icon">🎯</span>
+            <h3>Mission Scheduling</h3>
+          </div>
+          <p>Autonomous task prioritization based on mission objectives, power budget, and orbital position</p>
+          <div class="tech-tags"><span>Reinforcement Learning</span><span>Edge TPU</span></div>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card-header">
+            <span class="ai-icon">🔍</span>
+            <h3>Anomaly Detection</h3>
+          </div>
+          <p>Real-time fault detection across all subsystems using neural pattern recognition</p>
+          <div class="tech-tags"><span>CNN Models</span><span>Sensor Fusion</span></div>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card-header">
+            <span class="ai-icon">📊</span>
+            <h3>Data Filtering</h3>
+          </div>
+          <p>Onboard image analysis, cloud filtering, and scientific data prioritization before downlink</p>
+          <div class="tech-tags"><span>Image Segmentation</span><span>Compression</span></div>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card-header">
+            <span class="ai-icon">🌡️</span>
+            <h3>Thermal Balancing</h3>
+          </div>
+          <p>Predictive thermal management using heat flow models and adaptive radiator control</p>
+          <div class="tech-tags"><span>PID Control</span><span>ML Prediction</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 6 — COMMUNICATION -->
+  <section class="slide" id="slide-6">
+    <div class="slide-bg"><div class="stars-bg"></div><div class="overlay-dark"></div></div>
+    <div class="slide-content">
+      <div class="section-label">05 // COMMUNICATION</div>
+      <h2 class="slide-title">Hybrid <span class="accent">Radio + Optical</span> Link</h2>
+      <div class="comm-layout">
+        <div class="comm-comparison">
+          <div class="comm-col radio">
+            <h3>📻 Radio Backup</h3>
+            <div class="comm-specs">
+              <div class="spec-row"><span>Bandwidth</span><span class="val">~100 Mbps</span></div>
+              <div class="spec-row"><span>Range</span><span class="val">Deep Space</span></div>
+              <div class="spec-row"><span>Weather</span><span class="val green">All Conditions</span></div>
+              <div class="spec-row"><span>Power</span><span class="val yellow">Medium</span></div>
+              <div class="spec-row"><span>Security</span><span class="val yellow">Standard</span></div>
+            </div>
+          </div>
+          <div class="comm-vs">
+            <div class="vs-circle">AI<br>SWITCH</div>
+            <div class="vs-arrows">
+              <span>⟵</span><span>⟶</span>
+            </div>
+          </div>
+          <div class="comm-col optical">
+            <h3>🔦 Laser Primary</h3>
+            <div class="comm-specs">
+              <div class="spec-row"><span>Bandwidth</span><span class="val cyan">~10 Gbps</span></div>
+              <div class="spec-row"><span>Range</span><span class="val">LEO to GEO</span></div>
+              <div class="spec-row"><span>Weather</span><span class="val red">Clear Sky</span></div>
+              <div class="spec-row"><span>Power</span><span class="val green">Low</span></div>
+              <div class="spec-row"><span>Security</span><span class="val green">Quantum-Ready</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="comm-benefit">
+          <p>🤖 AI dynamically selects optimal link based on atmospheric conditions, data priority, and power budget</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 7 — THERMAL -->
+  <section class="slide" id="slide-7">
+    <div class="slide-bg"><div class="heat-bg"></div><div class="overlay-dark"></div></div>
+    <div class="slide-content">
+      <div class="section-label">06 // THERMAL MANAGEMENT</div>
+      <h2 class="slide-title">Advanced <span class="accent">Heat Control</span></h2>
+      <div class="thermal-grid">
+        <div class="thermal-card">
+          <div class="thermal-visual">
+            <div class="heat-pipe-anim"></div>
+          </div>
+          <h3>Heat Pipes</h3>
+          <p>Capillary-driven two-phase thermal transport with zero moving parts. Transfers heat from hot components to radiator surfaces efficiently.</p>
+        </div>
+        <div class="thermal-card">
+          <div class="thermal-visual">
+            <div class="pcm-anim"></div>
+          </div>
+          <h3>Phase-Change Buffers</h3>
+          <p>Materials absorb excess heat during sun exposure and release it in eclipse. Stabilizes temperature swings by ±40°C.</p>
+        </div>
+        <div class="thermal-card">
+          <div class="thermal-visual">
+            <div class="radiator-anim"></div>
+          </div>
+          <h3>Adaptive Radiators</h3>
+          <p>AI-controlled louver panels that adjust emissivity in real-time. Graphene heat spreaders for uniform thermal distribution.</p>
+        </div>
+      </div>
+      <div class="temp-gauge">
+        <div class="gauge-label">Operating Range</div>
+        <div class="gauge-bar">
+          <div class="gauge-cold">-150°C</div>
+          <div class="gauge-safe">SAFE ZONE: -20°C to +60°C</div>
+          <div class="gauge-hot">+150°C</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 8 — TELESCOPE / PAYLOAD -->
+  <section class="slide" id="slide-8">
+    <div class="slide-bg">
+      <img src="assets/space_telescope.png" alt="Space Telescope">
+      <div class="overlay-gradient"></div>
+    </div>
+    <div class="slide-content">
+      <div class="section-label">07 // MISSION PAYLOAD</div>
+      <h2 class="slide-title">Scientific <span class="accent">Instruments</span></h2>
+      <div class="payload-grid">
+        <div class="payload-card">
+          <div class="payload-icon">🔭</div>
+          <h3>Telescope Array</h3>
+          <p>Multi-spectrum imaging from UV to infrared. Onboard AI filters atmospheric noise and cloud cover automatically.</p>
+          <div class="payload-stat">Resolution: <strong>0.3m GSD</strong></div>
+        </div>
+        <div class="payload-card">
+          <div class="payload-icon">🌍</div>
+          <h3>Earth Observation</h3>
+          <p>Real-time environmental monitoring, disaster detection, and agricultural analysis with edge AI processing.</p>
+          <div class="payload-stat">Coverage: <strong>500km swath</strong></div>
+        </div>
+        <div class="payload-card">
+          <div class="payload-icon">🧪</div>
+          <h3>Scientific Suite</h3>
+          <p>Magnetometer, spectrometer, and particle detector for space weather monitoring and cosmic research.</p>
+          <div class="payload-stat">Sensors: <strong>12+ instruments</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 9 — LAUNCH / FEASIBILITY -->
+  <section class="slide" id="slide-9">
+    <div class="slide-bg">
+      <img src="assets/rocket_launch.png" alt="Rocket Launch">
+      <div class="overlay-gradient-left"></div>
+    </div>
+    <div class="slide-content solution-layout">
+      <div class="solution-text">
+        <div class="section-label">08 // FEASIBILITY</div>
+        <h2 class="slide-title">Why This <span class="accent">Works Now</span></h2>
+        <div class="feasibility-list">
+          <div class="feas-item"><span class="feas-check">✓</span><div><strong>Laser Comm is Proven</strong><p>NASA LCRD & ESA EDRS already demonstrate optical links in orbit</p></div></div>
+          <div class="feas-item"><span class="feas-check">✓</span><div><strong>Edge AI is Ready</strong><p>NVIDIA Jetson & Intel Movidius enable onboard ML at &lt;10W</p></div></div>
+          <div class="feas-item"><span class="feas-check">✓</span><div><strong>Advanced Materials Exist</strong><p>Graphene spreaders & PCM buffers are active research areas</p></div></div>
+          <div class="feas-item"><span class="feas-check">✓</span><div><strong>Modular Design is Trending</strong><p>ESA's OPS-SAT & DARPA's Blackjack prove modular spacecraft</p></div></div>
+          <div class="feas-item"><span class="feas-check">✓</span><div><strong>Cost is Dropping</strong><p>SmallSat launches now under $1M via rideshare programs</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 10 — TECH STACK -->
+  <section class="slide" id="slide-10">
+    <div class="slide-bg"><div class="circuit-bg"></div><div class="overlay-dark"></div></div>
+    <div class="slide-content">
+      <div class="section-label">09 // TECH STACK</div>
+      <h2 class="slide-title">Implementation <span class="accent">Technology</span></h2>
+      <div class="tech-stack-grid">
+        <div class="tech-col">
+          <h3>🖥️ Software</h3>
+          <div class="tech-item"><span class="tech-dot sw"></span>Python / C++ — Core Systems</div>
+          <div class="tech-item"><span class="tech-dot sw"></span>TensorFlow Lite — Edge AI Models</div>
+          <div class="tech-item"><span class="tech-dot sw"></span>ROS2 — Robotic Operations</div>
+          <div class="tech-item"><span class="tech-dot sw"></span>FreeRTOS — Real-Time OS</div>
+          <div class="tech-item"><span class="tech-dot sw"></span>CCSDS Protocols — Space Comms</div>
+        </div>
+        <div class="tech-col">
+          <h3>⚙️ Hardware</h3>
+          <div class="tech-item"><span class="tech-dot hw"></span>NVIDIA Jetson — AI Compute</div>
+          <div class="tech-item"><span class="tech-dot hw"></span>Xilinx FPGA — Signal Processing</div>
+          <div class="tech-item"><span class="tech-dot hw"></span>GaAs Solar Cells — Power</div>
+          <div class="tech-item"><span class="tech-dot hw"></span>Custom PCB — Module Bus</div>
+          <div class="tech-item"><span class="tech-dot hw"></span>Graphene Composites — Structure</div>
+        </div>
+        <div class="tech-col">
+          <h3>🧪 Simulation</h3>
+          <div class="tech-item"><span class="tech-dot sim"></span>MATLAB/Simulink — Thermal Sim</div>
+          <div class="tech-item"><span class="tech-dot sim"></span>STK — Orbital Analysis</div>
+          <div class="tech-item"><span class="tech-dot sim"></span>KiCad — PCB Design</div>
+          <div class="tech-item"><span class="tech-dot sim"></span>SolidWorks — CAD Models</div>
+          <div class="tech-item"><span class="tech-dot sim"></span>Docker — CI/CD Pipeline</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 11 — ROADMAP -->
+  <section class="slide" id="slide-11">
+    <div class="slide-bg"><div class="stars-bg"></div><div class="overlay-dark"></div></div>
+    <div class="slide-content">
+      <div class="section-label">10 // ROADMAP</div>
+      <h2 class="slide-title">Development <span class="accent">Timeline</span></h2>
+      <div class="timeline">
+        <div class="timeline-item active">
+          <div class="tl-phase">Phase 1</div>
+          <div class="tl-date">Q1-Q2 2026</div>
+          <h3>Research & Design</h3>
+          <p>Requirements analysis, architecture design, simulation models, PCB schematics</p>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-phase">Phase 2</div>
+          <div class="tl-date">Q3-Q4 2026</div>
+          <h3>Prototype</h3>
+          <p>AI core development, thermal testing, communication module breadboard, power system integration</p>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-phase">Phase 3</div>
+          <div class="tl-date">Q1-Q2 2027</div>
+          <h3>Integration & Test</h3>
+          <p>Full system integration, environmental testing, vibration/thermal vacuum tests</p>
+        </div>
+        <div class="timeline-item">
+          <div class="tl-phase">Phase 4</div>
+          <div class="tl-date">Q3 2027</div>
+          <h3>Launch Ready</h3>
+          <p>Flight model assembly, launch vehicle integration, mission operations setup</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 12 — THANK YOU -->
+  <section class="slide" id="slide-12">
+    <div class="slide-bg">
+      <img src="assets/deep_space_nebula.png" alt="Deep Space">
+      <div class="overlay-gradient"></div>
+    </div>
+    <div class="slide-content title-slide">
+      <div class="glitch-container">
+        <div class="hex-badge">🚀</div>
+        <h1 class="glitch" data-text="Thank You">Thank You</h1>
+        <p class="subtitle">The future of space is autonomous, intelligent, and modular.</p>
+      </div>
+      <div class="cta-links">
+        <a href="https://github.com/nexgen-smartsat" class="cta-btn"><span>⭐</span> GitHub Repository</a>
+        <a href="#" class="cta-btn secondary"><span>📄</span> Documentation</a>
+      </div>
+      <div class="team-badge">
+        <span class="pulse-dot"></span> NexGen SmartSat — Space Research Hackathon 2026
+      </div>
+    </div>
+    <div class="scan-line"></div>
+  </section>
+
+</div>
+
+<!-- Navigation -->
+<div class="nav-controls">
+  <button id="prevBtn" onclick="changeSlide(-1)">‹</button>
+  <div class="slide-counter"><span id="currentSlide">1</span> / <span id="totalSlides">12</span></div>
+  <button id="nextBtn" onclick="changeSlide(1)">›</button>
+</div>
+<div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+<script>
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slide');
+const totalSlides = slides.length;
+document.getElementById('totalSlides').textContent = totalSlides;
+
+function showSlide(index) {
+  slides.forEach((s, i) => {
+    s.classList.remove('active', 'exit-left', 'exit-right');
+    if (i === index) s.classList.add('active');
+  });
+  document.getElementById('currentSlide').textContent = index + 1;
+  document.getElementById('progressFill').style.width = ((index + 1) / totalSlides * 100) + '%';
+}
+
+function changeSlide(dir) {
+  const next = currentSlide + dir;
+  if (next < 0 || next >= totalSlides) return;
+  currentSlide = next;
+  showSlide(currentSlide);
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); changeSlide(1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); changeSlide(-1); }
+  if (e.key === 'f' || e.key === 'F') {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+});
+
+// Touch support
+let touchStartX = 0;
+document.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; });
+document.addEventListener('touchend', e => {
+  const diff = touchStartX - e.changedTouches[0].screenX;
+  if (Math.abs(diff) > 50) changeSlide(diff > 0 ? 1 : -1);
+});
+</script>
+</body>
+</html>
